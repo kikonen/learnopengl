@@ -127,7 +127,7 @@ namespace util
         // diagnostic, so the next operator-> dereferenced null. A null source is a legal null
         // conversion; only a non-null source that casts away is a real failure.
         template<typename T_type2>
-        explicit Ref(const Ref<T_type2>& o) noexcept
+        Ref(const Ref<T_type2>& o) noexcept
             : m_instance{ dynamic_cast<T_type*>(o.m_instance) }
         {
             assert((o.m_instance == nullptr || m_instance != nullptr)

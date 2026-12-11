@@ -12,6 +12,8 @@
 
 #include "ki/size.h"
 
+#include "registry/Registry.h"
+
 namespace event {
     class Dispatcher;
 }

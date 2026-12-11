@@ -34,7 +34,7 @@ namespace render {
         int size)
     {
         const auto& assets = ctx.getAssets();
-        auto* registry = ctx.getRegistry();
+        const auto& registry = ctx.getRegistry();
         auto& state = kigl::GLState::get();
 
         if (m_hdriTextureID <= 0) return;

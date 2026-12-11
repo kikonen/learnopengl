@@ -30,7 +30,7 @@ namespace render {
         const PrepareContext& ctx)
     {
         const auto& assets = ctx.getAssets();
-        auto* registry = ctx.getRegistry();
+        const auto& registry = ctx.getRegistry();
         auto& state = kigl::GLState::get();
 
         m_size = assets.brdfLutSize;

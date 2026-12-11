@@ -42,7 +42,7 @@ public:
     }
 
     NodeRegistry& getNodeRegistry() const noexcept;
-    Registry* getRegistry() const noexcept;
+    const util::Ref<Registry>& getRegistry() const noexcept;
 
     const util::Ref<Scene>& getScene() const noexcept;
 

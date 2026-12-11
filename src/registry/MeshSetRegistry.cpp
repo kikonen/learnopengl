@@ -144,7 +144,7 @@ std::shared_future<util::Ref<mesh::MeshSet>> MeshSetRegistry::startLoad(
                     throw "MESH_SET::NO_IMPORTER";
                 }
 
-                auto loaded = importer->load(*meshSet, m_defaultMaterial.get(), m_forceDefaultMaterial);
+                auto loaded = importer->load(*meshSet, m_defaultMaterial, m_forceDefaultMaterial);
 
                 // NOTE KI if not valid then null; avoids internal errors in render logic
                 if (loaded) {

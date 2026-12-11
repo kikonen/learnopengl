@@ -8,6 +8,8 @@
 
 #include "ki/size.h"
 
+#include "util/Ref.h"
+
 namespace model
 {
     class NodeType;
@@ -57,10 +59,10 @@ namespace model
             bool root);
 
         pool::NodeHandle attach();
-        pool::NodeHandle asyncAttach(Registry* registry);
+        pool::NodeHandle asyncAttach(const util::Ref<Registry>& registry);
         pool::NodeHandle asyncAttach(
             const ResolvedNode& resolved,
-            Registry* registry);
+            const util::Ref<Registry>& registry);
 
     private:
         void addResolvedNode(

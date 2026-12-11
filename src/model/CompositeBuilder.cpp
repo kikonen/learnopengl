@@ -196,7 +196,7 @@ namespace model
         return sorted[0].data->handle;
     }
 
-    pool::NodeHandle CompositeBuilder::asyncAttach(Registry* registry)
+    pool::NodeHandle CompositeBuilder::asyncAttach(const util::Ref<Registry>& registry)
     {
         std::vector<t_dag_item> sorted;
         {
@@ -219,7 +219,7 @@ namespace model
 
     pool::NodeHandle CompositeBuilder::asyncAttach(
         const ResolvedNode& resolved,
-        Registry* registry)
+        const util::Ref<Registry>& registry)
     {
         auto& nodeHandle = resolved.handle;
 

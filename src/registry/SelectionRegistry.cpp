@@ -65,19 +65,19 @@ void SelectionRegistry::clear()
 
     {
         m_selectionMaterial = Material::createMaterial(BasicMaterial::selection);
-        m_selectionMaterial->registerMaterial();
+        Material::registerMaterial(m_selectionMaterial);
         m_selectionMaterialIndex = m_selectionMaterial->m_registeredIndex;
     }
 
     {
         m_tagMaterial = Material::createMaterial(BasicMaterial::highlight);
-        m_tagMaterial->registerMaterial();
+        Material::registerMaterial(m_tagMaterial);
         m_tagMaterialIndex = m_tagMaterial->m_registeredIndex;
     }
 
     {
         m_wireframeMaterial = Material::createMaterial(BasicMaterial::wireframe);
-        m_wireframeMaterial->registerMaterial();
+        Material::registerMaterial(m_wireframeMaterial);
         m_wireframeMaterialIndex = m_wireframeMaterial->m_registeredIndex;
     }
 }

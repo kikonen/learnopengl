@@ -63,7 +63,7 @@ namespace {
         auto material = Material::createMaterial(BasicMaterial::basic);
         material->m_name = name;
         material->kd = color;
-        material->registerMaterial();
+        Material::registerMaterial(material);
         mesh->setMaterial(material);
 
         return mesh;
@@ -85,7 +85,7 @@ namespace {
         auto material = Material::createMaterial(BasicMaterial::basic);
         material->m_name = name;
         material->kd = glm::vec4{ 0.5f, 0.5f, 0.5f, 1.f }; // Gray color
-        material->registerMaterial();
+        Material::registerMaterial(material);
         mesh->setMaterial(material);
 
         return mesh;

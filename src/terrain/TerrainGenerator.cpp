@@ -92,7 +92,7 @@ namespace terrain {
         const model::Node& container)
     {
         const auto& assets = ctx.getAssets();
-        auto* registry = ctx.getRegistry();
+        const auto& registry = ctx.getRegistry();
 
         bool flipY = false;
         auto texture = loadTexture(flipY);
@@ -197,7 +197,7 @@ namespace terrain {
         const model::Node& container)
     {
         const auto& assets = ctx.getAssets();
-        auto* registry = ctx.getRegistry();
+        const auto& registry = ctx.getRegistry();
         const auto& dispatcherWorker = registry->m_dispatcherWorker;
 
         auto& entityRegistry = EntityRegistry::get();

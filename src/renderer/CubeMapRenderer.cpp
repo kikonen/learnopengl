@@ -127,7 +127,7 @@ void CubeMapRenderer::prepareRT(
     {
         m_tagMaterial = Material::createMaterial(BasicMaterial::highlight);
         m_tagMaterial->kd = glm::vec4(0.f, 0.8f, 0.8f, 1.f);
-        m_tagMaterial->registerMaterial();
+        Material::registerMaterial(m_tagMaterial);
     }
 
     const int size = assets.cubeMapSize;

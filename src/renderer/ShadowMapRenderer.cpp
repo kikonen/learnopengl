@@ -44,7 +44,7 @@ void ShadowMapRenderer::prepareRT(
     Renderer::prepareRT(ctx);
 
     const auto& assets = ctx.getAssets();
-    auto* registry = ctx.getRegistry();
+    const auto& registry = ctx.getRegistry();
 
     m_renderFrameStart = assets.shadowRenderFrameStart;
     m_renderFrameStep = assets.shadowRenderFrameStep;

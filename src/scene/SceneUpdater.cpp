@@ -63,7 +63,7 @@ void SceneUpdater::prepare()
     Updater::prepare();
 
     const auto& assets = Assets::get();
-    auto* registry = getRegistry();
+    const auto& registry = getRegistry();
 
     std::lock_guard lock(m_prepareLock);
 
@@ -146,7 +146,7 @@ void SceneUpdater::update(const UpdateContext& ctx)
 {
     KI_TIMER("[loop]  ");
 
-    auto* registry = getRegistry();
+    const auto& registry = getRegistry();
     auto& nodeRegistry = NodeRegistry::get();
     auto& physicsSystem = physics::PhysicsSystem::get();
     auto& scriptSystem = script::ScriptSystem::get();
@@ -258,7 +258,7 @@ void SceneUpdater::handleNodeRemoved(model::Node* node)
 
 std::string SceneUpdater::getStats()
 {
-    auto* registry = getRegistry();
+    const auto& registry = getRegistry();
     auto& commandEngine = script::CommandEngine::get();
     const auto pendingCommandCount = commandEngine.getPendingCount();
     const auto blockedCommandCount = commandEngine.getBlockedCount();
