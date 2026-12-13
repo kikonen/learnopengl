@@ -226,7 +226,7 @@ void TextGenerator::updateMaterial(const model::Node& container)
     if (!fontAtlas) return;
 
     auto* lodMesh = m_lodMesh.get();
-    auto* material = lodMesh->m_material.get();
+    const auto& material = lodMesh->m_material;
 
     if (material) {
         if (material->m_registeredIndex <= 0) return;

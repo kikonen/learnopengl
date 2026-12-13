@@ -208,7 +208,7 @@ namespace editor
 
             model::CompositeBuilder builder{ NodeRegistry::get() };
             if (builder.build(parentId, 0, type, state)) {
-                auto rootHandle = builder.asyncAttach(ctx.getRegistry());
+                const auto& rootHandle = builder.asyncAttach(ctx.getRegistry());
 
                 auto& commandEngine = script::CommandEngine::get();
                 commandEngine.addCommand(

@@ -80,7 +80,7 @@ void MirrorMapRenderer::prepareRT(
     {
         m_tagMaterial = Material::createMaterial(BasicMaterial::highlight);
         m_tagMaterial->kd = glm::vec4(0.f, 0.8f, 0.f, 1.f);
-        m_tagMaterial->registerMaterial();
+        Material::registerMaterial(m_tagMaterial);
     }
 
     m_renderFrameStart = assets.mirrorMapRenderFrameStart;

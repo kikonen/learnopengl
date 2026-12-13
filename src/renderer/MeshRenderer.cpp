@@ -41,7 +41,7 @@ void MeshRenderer::prepareRT(const PrepareContext& ctx)
 
     {
         m_fallbackMaterial = Material::createMaterial(BasicMaterial::yellow);
-        m_fallbackMaterial->registerMaterial();
+        Material::registerMaterial(m_fallbackMaterial);
     }
 
     // NOTE KI this is *forward* pass

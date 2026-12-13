@@ -77,7 +77,7 @@ void WaterMapRenderer::prepareRT(
 
     {
         m_tagMaterial = Material::createMaterial(BasicMaterial::highlight);
-        m_tagMaterial->registerMaterial();
+        Material::registerMaterial(m_tagMaterial);
     }
 
     m_renderFrameStart = assets.waterMapRenderFrameStart;

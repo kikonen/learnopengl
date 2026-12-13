@@ -389,9 +389,15 @@ void Material::assign(const Material& o)
     m_modelDir = oldModelDir;
 }
 
-ki::material_index Material::registerMaterial()
+//ki::material_index Material::registerMaterial()
+//{
+//    return MaterialRegistry::get().registerMaterial(this);
+//}
+
+ki::material_index Material::registerMaterial(
+    const util::Ref<Material>& material)
 {
-    return MaterialRegistry::get().registerMaterial(this);
+    return MaterialRegistry::get().registerMaterial(material);
 }
 
 uint16_t Material::getTexLayer(

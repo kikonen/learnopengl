@@ -48,7 +48,7 @@ void EnvironmentProbeRenderer::prepareRT(
         auto material = Material::createMaterial(BasicMaterial::highlight);
         material->m_name = "probe";
         material->kd = glm::vec4(0.2f, 0.8f, 0.1f, 1.f);
-        material->registerMaterial();
+        Material::registerMaterial(material);
         m_mesh->setMaterial(material);
     }
 
@@ -56,7 +56,7 @@ void EnvironmentProbeRenderer::prepareRT(
         auto material = Material::createMaterial(BasicMaterial::highlight);
         material->m_name = "probe";
         material->kd = glm::vec4(0.1f, 0.8f, 0.8f, 1.f);
-        material->registerMaterial();
+        Material::registerMaterial(material);
         m_mesh->setMaterial(material);
     }
 

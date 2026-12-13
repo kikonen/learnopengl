@@ -284,7 +284,7 @@ namespace mesh {
 
         const auto& assets = Assets::get();
 
-        auto* material = m_material.get();
+        const auto& material = m_material;
 
         if (!material) {
             throw "missing material";
@@ -301,7 +301,7 @@ namespace mesh {
         //        material->kd = glm::vec4{ 0.f, 0.5f, 0.f, 1.f };
         //}
 
-        material->registerMaterial();
+        Material::registerMaterial(material);
 
         // TODO KI basically material could be deleted at this point
     }

@@ -131,7 +131,7 @@ namespace model
         m_preparedWT = true;
 
         if (m_particleGeneratorDefinition) {
-            m_particleGeneratorDefinition->m_data.m_material->registerMaterial();
+            Material::registerMaterial(m_particleGeneratorDefinition->m_data.m_material);
         }
 
         if (m_meshContainer) {

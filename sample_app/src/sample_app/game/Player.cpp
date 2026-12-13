@@ -22,7 +22,7 @@ namespace game
     {
         // TODO KI unsafe
         Engine* engine = &ctx.getEngine();
-        auto* registry = ctx.getRegistry();
+        const auto& registry = ctx.getRegistry();
 
         m_listen_action_game_shoot.listen(
             event::Type::action_game_shoot,

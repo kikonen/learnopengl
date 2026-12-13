@@ -152,7 +152,7 @@ namespace loader {
             df.m_material = Material::createMaterial(BasicMaterial::yellow);
         }
         df.m_material->loadTextures();
-        df.m_material->registerMaterial();
+        Material::registerMaterial(df.m_material);
 
         df.m_sid = SID_REGISTER(data.name).asSid();
         df.m_materialIndex = df.m_material->m_registeredIndex;

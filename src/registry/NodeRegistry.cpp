@@ -528,7 +528,7 @@ std::pair<int, int> NodeRegistry::updateEntity(const UpdateContext& ctx)
 void NodeRegistry::attachListeners()
 {
     const auto& assets = Assets::get();
-    auto* registry = m_registry;
+    const auto& registry = m_registry;
 
     {
         const auto& dispatcher = registry->m_dispatcherWorker;
@@ -688,7 +688,7 @@ void NodeRegistry::notifyPendingChanges()
     //    m_registry->m_workerSnapshotRegistry,
     //    node->m_snapshotIndex, 1);
 
-    auto* registry = m_registry;
+    const auto& registry = m_registry;
 
     for (auto& nodeHandle : m_pendingAdded) {
         auto* node = nodeHandle.toNode();

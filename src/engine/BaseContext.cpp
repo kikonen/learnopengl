@@ -32,9 +32,9 @@ NodeRegistry& BaseContext::getNodeRegistry() const noexcept
     return NodeRegistry::get();
 }
 
-Registry* BaseContext::getRegistry() const noexcept
+const util::Ref<Registry>& BaseContext::getRegistry() const noexcept
 {
-    return m_engine.getRegistry().get();
+    return m_engine.getRegistry();
 }
 
 const util::Ref<Scene>& BaseContext::getScene() const noexcept
@@ -93,7 +93,7 @@ render::RenderContext BaseContext::toRenderContext() const
         "TOP",
         nullptr,
         m_engine.getClock(),
-        getRegistry(),
+        getRegistry().get(),
         scene->getCollection(),
         m_engine.getRenderData(),
         m_engine.getBatch(),

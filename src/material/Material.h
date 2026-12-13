@@ -135,7 +135,9 @@ public:
     // is effectively *inmmutable*
     //
     // @return m_registeredIndex
-    ki::material_index registerMaterial();
+    //ki::material_index registerMaterial();
+
+    static ki::material_index registerMaterial(const util::Ref<Material>& material);
 
     void prepare();
 

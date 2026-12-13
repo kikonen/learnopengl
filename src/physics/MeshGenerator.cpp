@@ -81,7 +81,7 @@ namespace {
             });
 
             for (auto& [shapeType, material] : g_materials) {
-                material->registerMaterial();
+                Material::registerMaterial(material);
             }
         }
     }

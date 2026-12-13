@@ -78,7 +78,7 @@ namespace render {
         const PrepareContext& ctx)
     {
         const auto& assets = ctx.getAssets();
-        auto* registry = ctx.getRegistry();
+        const auto& registry = ctx.getRegistry();
 
         if (m_pipeline.m_deferred) m_passDeferred->prepare(ctx);
         if (m_pipeline.m_oit) m_passOit->prepare(ctx);

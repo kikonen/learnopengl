@@ -104,7 +104,7 @@ void ShadowCascade::prepareRT(
     const PrepareContext& ctx)
 {
     const auto& assets = ctx.getAssets();
-    auto* registry = ctx.getRegistry();
+    const auto& registry = ctx.getRegistry();
 
     {
         m_solidShadowProgramId = ProgramRegistry::get().getProgram(SHADER_SHADOW);
